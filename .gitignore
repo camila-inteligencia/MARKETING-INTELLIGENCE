@@ -1,0 +1,28 @@
+# Dados reais: só nesta máquina (ver dados/LEIA-ME.md)
+dados/brutos/*
+!dados/brutos/.gitkeep
+dados/tratados/*
+!dados/tratados/.gitkeep
+
+# Entregáveis têm números reais de venda: ficam fora do Git
+entregaveis/**
+!entregaveis/**/
+!entregaveis/**/.gitkeep
+
+# Registro local de execução
+registros/
+
+# Credenciais e configurações pessoais
+.env
+*.env
+*.key
+*.pem
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Temporários do Office, do Windows e do Python
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+__pycache__/
